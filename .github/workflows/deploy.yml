@@ -33,6 +33,11 @@ jobs:
       - name: Build
         run: bun run build
 
+      - name: Check build output
+        run: |
+          echo "OUTPUT CONTENTS:"
+          find .output -maxdepth 3 -type f
+
       - name: Setup Pages
         uses: actions/configure-pages@v5
 
