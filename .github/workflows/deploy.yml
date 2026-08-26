@@ -40,7 +40,6 @@ jobs:
         uses: actions/upload-pages-artifact@v3
         with:
           path: './.output/public'
-          
 
       - name: Deploy
         uses: actions/deploy-pages@v4
